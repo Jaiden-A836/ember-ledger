@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Ember Ledger",
+    "slug": "ember-ledger",
+    "genre": "workflow",
+    "seed": 501574637,
+    "os_target": "windows",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "note_vault",
+        "name": "Note Vault",
+        "desc": "Tagged quick-capture notes"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "slate_clean",
+        "name": "Slate Clean",
+        "desc": "Sky blue on slate",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#0F172A",
+          "danger": "#FB7185",
+          "text": "#E2E8F0"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 11,
+      "list_limit": 76,
+      "tag_max": 22,
+      "title_max": 100,
+      "tone_shift": 3
+    },
+    "description": "Ember Ledger is a workflow helper built in Rust that keeps a list of Note Vault in a Tab-Separated Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "e326fdad7a2fa8dc4b84ce230c3d4dd076f820d0f5e45abf02e63cd32a322708",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
